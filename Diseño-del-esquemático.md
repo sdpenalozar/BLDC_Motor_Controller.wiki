@@ -21,13 +21,16 @@ Dado que en la PCB a implementar solo se busca ubicar el chip de la ESP32-WROOM 
 Luego, para subir los respectivos códigos, se utiliza el módulo USB TTL y se realiza la conexión de los pines TX y RX del módulo, a los pines RX0 y TX0 de la ESP32. Este módulo se puede conseguir fácilmente en [Mactronica](https://www.mactronica.com.co/conversor-mini-usb-a-ttl-ftdi-ft232rl) ó [Zamux Electronica](https://www.zamux.co/search?q=ttl) y toda la conexión correspondiente se muestra a continuación:  
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/86574571/177648905-1cfc02a9-245f-40bb-ae4a-10e7e3560ae2.png" width="500" height="300" />
+  <img src="https://github.com/sdpenalozar/BLDC_Motor_Controller/blob/7f346c5d5b093c82c1eb75017593ac5a912d26ed/Im%C3%A1genes/Conexion_TTL.png" width="500" height="300" />
 </p>
 
+# 
 
 
 
 
 # Diseño completo del esquemático
+
+Finalmente, el diseño completo del esquemático se muestra a continuación:
 
 ![image](https://user-images.githubusercontent.com/86574571/177591380-25e21714-e323-4785-91af-1d919b035a48.png)
