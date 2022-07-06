@@ -26,6 +26,14 @@ Luego, para subir los respectivos códigos, se utiliza el módulo USB TTL y se r
 
 # 
 
+# Reguladores de tensión
+
+Además de lo mencionado anteriormente, fue necesario incluir un regulador de voltaje de 3.3 V, puesto que la energía que se le suministrará externamente es mayor a este valor debido a los valores de tensión que las baterías convencionales del mercado suministran. Así pues, se presenta de la siguiente forma:
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/86574571/177650726-2716f942-2c13-423f-bdde-ca6634577900.png" width="500" height="300" />
+</p>
+
 
 
 
