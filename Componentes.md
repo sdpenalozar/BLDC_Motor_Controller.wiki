@@ -93,9 +93,7 @@ Finalmente, como último componente se tiene el controlador del motor Brushless 
   <img src="https://github.com/sdpenalozar/BLDC_Motor_Controller/blob/7f1ced7d89bdb6b8b3ff210311591e3ef048a0c2/Im%C3%A1genes/Controlador_Motor.png" width="400" height="400" />
 </p>
 
-El datasheet del componente se puede observar más detalladamente en el siguiente hipervínculo: [Datasheet Controlador motor Brushless DC](https://github.com/sdpenalozar/BLDC_Motor_Controller/blob/17e106c58759a36505d1e95116afe55b8297ee66/Datasheets/Pantalla_NX3224T028.pdf)
-
-
+Entre las principales características técnicas se encuentran:
 * Voltaje de funcionamiento: DC 12V-36V
 * Corriente de funcionamiento: <=15A
 * Potencia del conductor: <=500W
@@ -104,3 +102,6 @@ El datasheet del componente se puede observar más detalladamente en el siguient
 * Protección contra sobrecorriente: Sí
 * Control de dirección: Sí
 * Señal de control de velocidad: Sí
+
+El datasheet del componente se puede observar más detalladamente en el siguiente hipervínculo: [Datasheet Controlador motor Brushless DC](https://github.com/sdpenalozar/BLDC_Motor_Controller/blob/17e106c58759a36505d1e95116afe55b8297ee66/Datasheets/Pantalla_NX3224T028.pdf)
+
