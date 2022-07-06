@@ -37,3 +37,11 @@ La fabricación de la PCB se realizo de manera Online por medio de la empresa JL
 Luego, se escogen las características de sustrato, en nuestro caso FR4, color, entre otras. Es necesario resaltar que JLCPCB permite hacer mínimo 5 tarjetas por diseño, no menos y si se solicita soldar los componentes, puede que el tiempo de espera para que llegue la PCB aumente hasta 3 semanas como nos sucedió a nosotros.
 
 # PCB impresa
+
+Luego de que llegara la PCB, el aspecto es como se muestra a continuación:
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/86574571/177661431-bde4ac6c-ae80-4a90-ac86-556c166105f3.png" width="700" height="250" />
+</p>
+
+Y finalmente, después de comprar todos los componentes (La mayoría de montaje superficial en Sigma Electrónica ) y soldarlos, se obtuvo el siguiente prototipo terminado:
