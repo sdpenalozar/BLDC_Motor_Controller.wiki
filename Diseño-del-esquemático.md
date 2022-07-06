@@ -8,7 +8,9 @@ En primer lugar, fue necesario seleccionar correctamente el módulo de la ESP32 
 
 ![image](https://user-images.githubusercontent.com/86574571/177593829-075a5a81-013c-486f-b751-690907d40a52.png)
 
+Teniendo en cuenta esto, se 
 
 
+# Diseño completo del esquemático
 
 ![image](https://user-images.githubusercontent.com/86574571/177591380-25e21714-e323-4785-91af-1d919b035a48.png)
