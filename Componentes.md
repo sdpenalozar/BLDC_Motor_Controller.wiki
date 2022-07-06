@@ -6,7 +6,7 @@ En primer lugar, fue necesario seleccionar correctamente el módulo de la ESP32 
 
 Este módulo integra funciones de WiFi, Bluetooth que pueden ser usados en una amplia gama de aplicaciones, así mismo, permite el desarrollo de aplicaciones en diferentes lenguajes de programación, frameworks, librerías y recursos diversos. Para el presente proyecto se utilizará principalmente MicroPython y Arduino, sin embargo, también es posible elegir Esp-idf(Espressif IoT Development Framework) desarrollado por el fabricante del chip, RTOS's (como Zephyr Project, Mongoose OS, NuttX RTOS), Javascript (Espruino, Duktape, Mongoose JS), entre otros.
 
-El datasheet del componente se puede observar más detalladamente en el siguiente [Datasheet ESP32- WROOM 32](Datasheets/ESP32-WROOM.pdf)
+El datasheet del componente se puede observar más detalladamente en el siguiente [Datasheet ESP32- WROOM 32](https://github.com/sdpenalozar/BLDC_Motor_Controller/blob/29bc2e563fb4cd56ed979f487b09f8ab0f6f8539/Datasheets/ESP32-WROOM.pdf)
 
 
 # Sensor de corriente ACS712
