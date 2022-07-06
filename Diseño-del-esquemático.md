@@ -51,3 +51,5 @@ Finalmente, se emplean conectores tipo Socket y se verifica que los dispositivos
 Teniendo en cuenta lo anterior, el diseño completo del esquemático se muestra a continuación:
 
 ![image](https://user-images.githubusercontent.com/86574571/177591380-25e21714-e323-4785-91af-1d919b035a48.png)
+
+Así mismo, para mayor detalle, se puede acceder al siguiente link: [Esquemático](https://github.com/sdpenalozar/BLDC_Motor_Controller/blob/8a54a02ca0acd3ba4454d1fbfa399af5950db9e4/Proyecto%20KiCad/Esquematico_Completo.pdf)
