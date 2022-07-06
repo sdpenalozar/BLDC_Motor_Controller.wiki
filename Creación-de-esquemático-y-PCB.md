@@ -1,4 +1,6 @@
 # Diseño de la PCB
+
+## Diseño del esquemático
 Para el diseño de la PCB se utilizó el software libre _KiCad_. Teniendo en cuenta esto, el circuito esquemático se dividió en 4 etapas.
 1. 
 
