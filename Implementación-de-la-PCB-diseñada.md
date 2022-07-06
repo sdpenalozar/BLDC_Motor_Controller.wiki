@@ -1,5 +1,25 @@
 # Ubicación de componentes y ruteo
 
+En esta etapa, se exportó el circuito esquemático diseñado y se asignó las respectivas huellas para lograr el proposito deseado. Así mismo, se utilizó una PCB doble cara, junto con componentes de montaje superficial (SMD) y _Through-hole_ accesibles comercialmente y los componentes de salida se ubicaron en los laterales de la caja con el fin de acceder a ellos fácilmente.
+
+Luego, para determinar el ancho de las pistas de cobre, se utilizó la herramienta de KiCad de _Calculo de Placa/Ancho de Pista_, asumiento que por todos los caminos, excepto los que están conectados al regulador de 36V/5V, circulará máximo una corriente de 1 A, se obtuvo:
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/86574571/177658582-5105c872-bf52-4c99-bd33-6668075050af.png" width="700" height="400" />
+</p>
+
+Y por los caminos que se encuentran conectados directamente a la batería de 36 V:
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/86574571/177658412-7e2a5a8d-b60b-4f63-b7bd-b4a5d8516d8d.png" width="700" height="400" />
+</p>
+
+
+
+
+
+Finalmente, el ruteo de GND se hace a través de la creación de zonas de relleno en las caras frontal y trasera y el diseño final de la PCB se muestra a continuación:
+
 <p align="center">
   <img src="https://user-images.githubusercontent.com/86574571/177656935-086e5262-6d42-49a7-aec1-010d5c24fb43.png" width="700" height="250" />
 </p>
