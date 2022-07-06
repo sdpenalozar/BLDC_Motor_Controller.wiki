@@ -25,3 +25,5 @@ Finalmente, el ruteo de GND se hace a través de la creación de zonas de rellen
 En esta etapa, se presentaron varios errores que pueden ser corregidos en futuras implementaciones o simplemente los enunciamos para que no sucedan en proyectos futuros. Tuvimos errores al momento de escoger las huellas de los Socket donde van conectados los componentes de entrada dado que el tamaño de los sockets comerciales y en los cuales se realizan las pruebas de protoboard son de 2.5 mm, nosotros no nos fijamos en el tamaño y resultó más complicada la implementación física, ya que fue necesario utilizar cinta Ribbon para lograr conectar todos los componentes necesarios.
 
 Así mismo, se implementaron resistencias y condensadores de _Through-hole_ pero, por optimización de espacio hubiera sido mejor implementar estos componentes de montaje superficial si se van a implementar de manera general y no hay restricciones que impidan su uso.
+
+# Proceso de compa y fabricación
