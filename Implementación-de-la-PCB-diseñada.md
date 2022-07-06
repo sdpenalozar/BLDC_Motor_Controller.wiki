@@ -26,4 +26,12 @@ En esta etapa, se presentaron varios errores que pueden ser corregidos en futura
 
 Así mismo, se implementaron resistencias y condensadores de _Through-hole_ pero, por optimización de espacio hubiera sido mejor implementar estos componentes de montaje superficial si se van a implementar de manera general y no hay restricciones que impidan su uso.
 
-# Proceso de compa y fabricación
+# Proceso de compra y fabricación
+
+La fabricación de la PCB se realizo de manera Online por medio de la empresa JLCPCB de China. Una vez se ingresa a la [página](https://cart.jlcpcb.com/quote), es necesario agregar los archivos gerber extraidos de KiCad en un archivo comprimido .zip tal como se muestra a continuación:
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/86574571/177660570-dc3e26bb-0a85-40d7-b057-2e9f424d32ef.png" width="900" height="400" />
+</p>
+
+Luego, se escogen las características de sustrato, en nuestro caso FR4, color, entre otras. Es necesario resaltar que JLCPCB permite hacer mínimo 5 tarjetas por diseño, no menos y si se solicita soldar los componentes, puede que el tiempo de espera para que llegue la PCB aumente hasta 3 semanas como nos sucedió a nosotros.
