@@ -83,6 +83,24 @@ Así mismo, se utiliza el software [Nextion Editor](https://nextion.tech/nextion
   <img src="https://github.com/sdpenalozar/BLDC_Motor_Controller/blob/fe4aac76f82368fc41afcdb21cfd7b9b25bcaead/Im%C3%A1genes/Nextion_Editor.png" width="600" height="300" />
 </p>
 
-
-
 El datasheet del componente se puede observar más detalladamente en el siguiente hipervínculo: [Datasheet Pantalla Nextion](https://github.com/sdpenalozar/BLDC_Motor_Controller/blob/17e106c58759a36505d1e95116afe55b8297ee66/Datasheets/Pantalla_NX3224T028.pdf)
+
+# Controlador motor Brushless DC 
+
+Finalmente, como último componente se tiene el controlador del motor Brushless DC del proyecto. Inicialmente se planteó diseñar este controlador para la Segunda Competencia Nacional de Vehículos Eléctricos, sin embargo, dado el tiempo limitado del proyecto y las dificultades que se nos presentaron durante el diseño, se decidió comprar la tarjeta que controla el motor y centrarnos en los aspectos de medición de corriente, potencia, temperatura y desarrollo de la interfaz gráfica con el usuario tal como se mencionaba anteriormente. Luego, se espera que para la competencia EcoShell Marathon se integren todos los componentes mencionados anteriormente y se tenga completamente diseñado el controlador.
+
+<p align="center">
+  <img src="https://github.com/sdpenalozar/BLDC_Motor_Controller/blob/7f1ced7d89bdb6b8b3ff210311591e3ef048a0c2/Im%C3%A1genes/Controlador_Motor.png" width="400" height="400" />
+</p>
+
+El datasheet del componente se puede observar más detalladamente en el siguiente hipervínculo: [Datasheet Controlador motor Brushless DC](https://github.com/sdpenalozar/BLDC_Motor_Controller/blob/17e106c58759a36505d1e95116afe55b8297ee66/Datasheets/Pantalla_NX3224T028.pdf)
+
+
+* Voltaje de funcionamiento: DC 12V-36V
+* Corriente de funcionamiento: <=15A
+* Potencia del conductor: <=500W
+* Voltaje de velocidad: 0.1V-5V
+* Activar Control: Sí
+* Protección contra sobrecorriente: Sí
+* Control de dirección: Sí
+* Señal de control de velocidad: Sí
