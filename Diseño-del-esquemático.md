@@ -29,7 +29,7 @@ Luego, para subir los respectivos códigos, se utiliza el módulo USB TTL y se r
 # Reguladores de tensión
 
 Además de lo mencionado anteriormente, fue necesario incluir al esquemático 2 reguladores de tensión dado que se utiliza una batería de 36V para alimentar todos los componentes, la ESP32 funciona óptimamente a 3.3V y algunos de los componentes del proyecto funcionan a 5 V. Entonces, se implementó un circuito que reduce la tensión de 36 V a 5 V mediante el regulador LM2576-S 5.0, el cual de acuerdo al datasheet y a lo recomendado por el fabricante, necesita un condensador a la entrada y a la salida, un diodo Shottky y una inductancia tal como se muestra en el diagrama inferior.
-Por otra parte, también se introduce un regulador de 5 V a 3.3 V para energizar la ESP32 y sensores como el de temperatura, donde se alimentaria en caso de ser necesario, el transceptor BUS CAN y el conector MicroSD.
+Por otra parte, también se introduce un regulador de 5 V a 3.3 V mediante el integrado ASM1117 para energizar la ESP32 y sensores como el de temperatura, donde se alimentaria en caso de ser necesario, el transceptor BUS CAN y el conector MicroSD. Este regulador requiere de un diodo de protección en serie con la entrada, un condensador a la entrada y dos condensadores a la salida de acuerdo al datasheet y recomendaciones del fabricante.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/86574571/177650726-2716f942-2c13-423f-bdde-ca6634577900.png" width="500" height="400" />
