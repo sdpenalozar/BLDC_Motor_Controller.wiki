@@ -9,7 +9,4 @@ Este módulo integra funciones de WiFi, Bluetooth que pueden ser usados en una a
 El datasheet del componente se puede observar más detalladamente en el siguiente [Datasheet ESP32- WROOM 32](Datasheets/ESP32-WROOM.pdf)
 
 
-
-![image](https://user-images.githubusercontent.com/86574571/177593829-075a5a81-013c-486f-b751-690907d40a52.png)
-
 # Sensor de corriente ACS712
