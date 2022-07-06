@@ -8,7 +8,7 @@ En primer lugar, fue necesario seleccionar correctamente el módulo de la ESP32 
 
 ![image](https://user-images.githubusercontent.com/86574571/177593829-075a5a81-013c-486f-b751-690907d40a52.png)
 
-Teniendo en cuenta esto, se 
+Teniendo en cuenta esto, se utilizaron conectores globales para identificar las señales de los diferentes sensores que ingresan a a la ESP32, luego, a los pines que no son utilizados se utilizó el símbolo de no conexión para no presentar errores al momento de realizar el ruteo.
 
 
 # Diseño completo del esquemático
