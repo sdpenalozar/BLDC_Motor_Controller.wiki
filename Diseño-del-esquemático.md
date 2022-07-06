@@ -1,6 +1,6 @@
 Para el diseño del esquemático se utilizó el software libre _KiCad_ dada la facilidad de manejo y posteriormente su sencilla conversión a placa de circuito impreso. Teniendo en cuenta esto, el circuito se dividió en las etapas que se muestran a continuación:
 
-## Consideraciones ESP32- WROOM 32 
+# Consideraciones ESP32- WROOM 32 
 En primer lugar, fue necesario seleccionar correctamente el módulo de la ESP32 a utilizar en el proyecto y los pines correspondientes al mismo. En este caso, se seleccionó el SoC EP32 con oscilador WROOM tal como se muestra a continuación: 
 ![image](https://user-images.githubusercontent.com/86574571/177595380-1ad2f4b1-7734-4903-9753-508d4bbe2892.png)
 
