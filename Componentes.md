@@ -23,4 +23,4 @@ El datasheet del componente se puede observar más detalladamente en el siguient
 # Sensor de corriente ACS712
 
 
-![Sensor_Current](https://github.com/sdpenalozar/BLDC_Motor_Controller/blob/2f619c39740ec0856918f08e7d90388dd41f2a5d/Im%C3%A1genes/Sensor_Corriente.png =500x250)
+![Image alt text](https://github.com/sdpenalozar/BLDC_Motor_Controller/blob/2f619c39740ec0856918f08e7d90388dd41f2a5d/Im%C3%A1genes/Sensor_Corriente.png)
